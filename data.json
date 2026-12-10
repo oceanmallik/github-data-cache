@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:54:19.067Z",
+  "generated_at": "2026-12-10T10:56:48.486Z",
   "profile": {
     "name": "Ocean Mallik",
     "login": "oceanmallik",
@@ -11,26 +11,6 @@
   },
   "repos": [
     {
-      "id": 1489930218,
-      "name": "DIUNoteWeb",
-      "description": null,
-      "language": "JavaScript",
-      "fork": false,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-09T18:36:04Z",
-      "updated_at": "2026-12-09T14:49:26Z",
-      "html_url": "https://github.com/oceanmallik/DIUNoteWeb",
-      "homepage": null,
-      "contributors": [
-        {
-          "username": "oceanmallik",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
-          "profile_url": "https://github.com/oceanmallik"
-        }
-      ]
-    },
-    {
       "id": 1256366721,
       "name": "DIUNoteApp",
       "description": "An External Application to support DIUNotesBuddy Website",
@@ -38,7 +18,7 @@
       "fork": false,
       "stargazers_count": 1,
       "forks_count": 0,
-      "pushed_at": "2026-12-09T18:13:48Z",
+      "pushed_at": "2026-12-10T09:59:45Z",
       "updated_at": "2026-12-09T17:46:32Z",
       "html_url": "https://github.com/oceanmallik/DIUNoteApp",
       "homepage": "https://diunotesbuddy.live/",
@@ -58,7 +38,7 @@
       "fork": false,
       "stargazers_count": 4,
       "forks_count": 1,
-      "pushed_at": "2026-12-09T16:06:16Z",
+      "pushed_at": "2026-12-10T06:36:12Z",
       "updated_at": "2026-11-23T10:30:45Z",
       "html_url": "https://github.com/oceanmallik/oceanmallik",
       "homepage": "https://www.oceanmallik.com/",
@@ -81,6 +61,51 @@
       ]
     },
     {
+      "id": 1462668238,
+      "name": "github-data-cache",
+      "description": "A simple github data cache workflow that gets my github repo data every hour. Bypasses github api limit. ",
+      "language": "JavaScript",
+      "fork": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-09T22:54:24Z",
+      "updated_at": "2026-11-24T15:51:00Z",
+      "html_url": "https://github.com/oceanmallik/github-data-cache",
+      "homepage": null,
+      "contributors": [
+        {
+          "username": "github-actions[bot]",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "profile_url": "https://github.com/apps/github-actions"
+        },
+        {
+          "username": "oceanmallik",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
+          "profile_url": "https://github.com/oceanmallik"
+        }
+      ]
+    },
+    {
+      "id": 1489930218,
+      "name": "DIUNoteWeb",
+      "description": null,
+      "language": "JavaScript",
+      "fork": false,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-09T18:36:04Z",
+      "updated_at": "2026-12-09T14:49:26Z",
+      "html_url": "https://github.com/oceanmallik/DIUNoteWeb",
+      "homepage": null,
+      "contributors": [
+        {
+          "username": "oceanmallik",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
+          "profile_url": "https://github.com/oceanmallik"
+        }
+      ]
+    },
+    {
       "id": 1488743327,
       "name": "localMessenger-withC",
       "description": "A chatting platform that uses local network",
@@ -93,31 +118,6 @@
       "html_url": "https://github.com/oceanmallik/localMessenger-withC",
       "homepage": null,
       "contributors": [
-        {
-          "username": "oceanmallik",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
-          "profile_url": "https://github.com/oceanmallik"
-        }
-      ]
-    },
-    {
-      "id": 1462668238,
-      "name": "github-data-cache",
-      "description": "A simple github data cache workflow that gets my github repo data every hour. Bypasses github api limit. ",
-      "language": "JavaScript",
-      "fork": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-09T07:19:20Z",
-      "updated_at": "2026-11-24T15:51:00Z",
-      "html_url": "https://github.com/oceanmallik/github-data-cache",
-      "homepage": null,
-      "contributors": [
-        {
-          "username": "github-actions[bot]",
-          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "profile_url": "https://github.com/apps/github-actions"
-        },
         {
           "username": "oceanmallik",
           "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
