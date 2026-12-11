@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T04:02:45.855Z",
+  "generated_at": "2026-12-11T21:33:51.641Z",
   "profile": {
     "name": "Ocean Mallik",
     "login": "oceanmallik",
     "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
     "html_url": "https://github.com/oceanmallik",
-    "public_repos": 34,
+    "public_repos": 35,
     "followers": 7,
     "following": 12
   },
@@ -18,7 +18,7 @@
       "fork": false,
       "stargazers_count": 4,
       "forks_count": 1,
-      "pushed_at": "2026-12-10T23:49:47Z",
+      "pushed_at": "2026-12-11T14:12:40Z",
       "updated_at": "2026-11-23T10:30:45Z",
       "html_url": "https://github.com/oceanmallik/oceanmallik",
       "homepage": "https://www.oceanmallik.com/",
@@ -37,6 +37,61 @@
           "username": "rivermallik",
           "avatar_url": "https://avatars.githubusercontent.com/u/269083221?v=4",
           "profile_url": "https://github.com/rivermallik"
+        }
+      ]
+    },
+    {
+      "id": 1389387806,
+      "name": "CapstoneProjectWithC",
+      "description": "Yes! Capstone Project!! ",
+      "language": "C",
+      "fork": false,
+      "stargazers_count": 2,
+      "forks_count": 1,
+      "pushed_at": "2026-12-11T12:36:39Z",
+      "updated_at": "2026-12-11T14:17:03Z",
+      "html_url": "https://github.com/oceanmallik/CapstoneProjectWithC",
+      "homepage": null,
+      "contributors": [
+        {
+          "username": "oceanmallik",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
+          "profile_url": "https://github.com/oceanmallik"
+        },
+        {
+          "username": "Shahriyar-Abid",
+          "avatar_url": "https://avatars.githubusercontent.com/u/336934688?v=4",
+          "profile_url": "https://github.com/Shahriyar-Abid"
+        },
+        {
+          "username": "Himel-1025",
+          "avatar_url": "https://avatars.githubusercontent.com/u/191158510?v=4",
+          "profile_url": "https://github.com/Himel-1025"
+        }
+      ]
+    },
+    {
+      "id": 1462668238,
+      "name": "github-data-cache",
+      "description": "A simple github data cache workflow that gets my github repo data every hour. Bypasses github api limit. ",
+      "language": "JavaScript",
+      "fork": false,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-11T04:02:52Z",
+      "updated_at": "2026-11-24T15:51:00Z",
+      "html_url": "https://github.com/oceanmallik/github-data-cache",
+      "homepage": null,
+      "contributors": [
+        {
+          "username": "github-actions[bot]",
+          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
+          "profile_url": "https://github.com/apps/github-actions"
+        },
+        {
+          "username": "oceanmallik",
+          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
+          "profile_url": "https://github.com/oceanmallik"
         }
       ]
     },
@@ -73,31 +128,6 @@
       "html_url": "https://github.com/oceanmallik/DIUNoteWeb",
       "homepage": null,
       "contributors": [
-        {
-          "username": "oceanmallik",
-          "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
-          "profile_url": "https://github.com/oceanmallik"
-        }
-      ]
-    },
-    {
-      "id": 1462668238,
-      "name": "github-data-cache",
-      "description": "A simple github data cache workflow that gets my github repo data every hour. Bypasses github api limit. ",
-      "language": "JavaScript",
-      "fork": false,
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-10T10:56:55Z",
-      "updated_at": "2026-11-24T15:51:00Z",
-      "html_url": "https://github.com/oceanmallik/github-data-cache",
-      "homepage": null,
-      "contributors": [
-        {
-          "username": "github-actions[bot]",
-          "avatar_url": "https://avatars.githubusercontent.com/in/15368?v=4",
-          "profile_url": "https://github.com/apps/github-actions"
-        },
         {
           "username": "oceanmallik",
           "avatar_url": "https://avatars.githubusercontent.com/u/159070483?v=4",
